@@ -1,20 +1,52 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# HR Pro Toolkit - Raffle & Team Maker
 
-# Run and deploy your AI Studio app
+A modern React application for HR professionals to manage team activities.
 
-This contains everything you need to run your app locally.
+## 🚀 Getting Started
 
-View your app in AI Studio: https://ai.studio/apps/drive/1xBwuo5ajH4ccTDPHdol7kgqnGdSiPemv
+### Prerequisites
+- Node.js (v20 recommended)
+- npm
 
-## Run Locally
+### Installation
 
-**Prerequisites:**  Node.js
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
+### Development
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Start the development server:
+```bash
+npm run dev
+```
+
+### Build
+
+Build for production:
+```bash
+npm run build
+```
+
+Preview the production build:
+```bash
+npm run preview
+```
+
+## 🛠 Deployment
+
+This project is configured to automatically deploy to **GitHub Pages** using GitHub Actions.
+
+### Setup
+1. Go to your repository **Settings** -> **Pages**.
+2. Under "Build and deployment", select **GitHub Actions** as the source.
+3. The deployment workflow can be found in `.github/workflows/deploy.yml`.
+4. Push your changes to the `main` branch to trigger a deployment.
+
+## 📂 Project Structure
+
+- `src/` - Source code
+- `dist/` - Production build output (gitignored)
+- `.github/workflows/` - CI/CD configurations
