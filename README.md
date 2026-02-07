@@ -35,6 +35,7 @@ Preview the production build:
 npm run preview
 ```
 
+
 ## 🛠 Deployment
 
 This project is configured to automatically deploy to **GitHub Pages** using GitHub Actions.
